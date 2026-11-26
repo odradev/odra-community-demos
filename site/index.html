@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odra community demos on Casper</title>
+    <meta
+      name="description"
+      content="Smart contracts for Casper built from ideas of the Casper community, each with a web app to try on the testnet."
+    />
+    <link rel="icon" href="./assets/favicon.png" />
+    <link rel="stylesheet" href="./odra.css" />
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body>
+    <header class="band">
+      <div class="inner">
+        <a href="./"><img src="./assets/odra-logo-white.png" alt="Odra" width="110" height="32" /></a>
+        <span class="sep"></span>
+        <h1>Community demos</h1>
+      </div>
+    </header>
+
+    <main>
+      <div class="toolbar">
+        <span class="pill">Demos on the Casper testnet</span>
+        <div><a class="button" href="{{repository}}">Source on GitHub</a></div>
+      </div>
+
+      <section class="hero">
+        <div class="count">
+          <div class="reading">{{count}}</div>
+          <div class="label">{{count-label}}</div>
+        </div>
+        <div class="text">
+          <div class="kicker">Odra community demos</div>
+          <p class="claim">Ideas from the Casper community, built into contracts you can try</p>
+          <p class="sub">
+            Each demo started as an idea someone described in the community chat. An AI agent wrote
+            the contract in <a href="https://odra.dev">Odra</a> and the web app, and a maintainer
+            reviewed it before it was published. Connect a testnet wallet and use it.
+          </p>
+        </div>
+      </section>
+
+      <div class="cards">
+        {{cards}}
+      </div>
+
+      <footer>
+        <p>
+          Built with <a href="https://odra.dev">Odra</a> from community ideas. The contracts were written by
+          an AI agent, are examples and are not audited; the apps run on the Casper testnet, where nothing
+          costs real money. No app here will ever ask for a recovery phrase or a mainnet signature.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
